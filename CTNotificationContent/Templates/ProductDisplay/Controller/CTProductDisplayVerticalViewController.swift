@@ -98,8 +98,7 @@ import UserNotificationsUI
             self.titleLabel.setHTMLText(jsonContent?.pt_bt1 ?? "")
             self.subTitleLabel.setHTMLText(jsonContent?.pt_st1 ?? "")
             self.deeplink = jsonContent?.pt_dl1 ?? ""
-            let priceText = "₹ " + (jsonContent?.pt_price1 ?? "")
-            self.priceLabel.text = priceText
+            self.priceLabel.text = jsonContent?.pt_price1 ?? ""
             break
         case 2:
             self.bigImageView.image = smallImageBtn2.image
@@ -107,8 +106,7 @@ import UserNotificationsUI
             self.titleLabel.setHTMLText(jsonContent?.pt_bt2 ?? "")
             self.subTitleLabel.setHTMLText(jsonContent?.pt_st2 ?? "")
             self.deeplink = jsonContent?.pt_dl2 ?? ""
-            let priceText = "₹ " + (jsonContent?.pt_price2 ?? "")
-            self.priceLabel.text = priceText
+            self.priceLabel.text = jsonContent?.pt_price2 ?? ""
             break
         case 3:
             self.bigImageView.image = smallImageBtn3.image
@@ -116,8 +114,7 @@ import UserNotificationsUI
             self.titleLabel.setHTMLText(jsonContent?.pt_bt3 ?? "")
             self.subTitleLabel.setHTMLText(jsonContent?.pt_st3 ?? "")
             self.deeplink = jsonContent?.pt_dl3 ?? ""
-            let priceText = "₹ " + (jsonContent?.pt_price3 ?? "")
-            self.priceLabel.text = priceText
+            self.priceLabel.text = jsonContent?.pt_price3 ?? ""
             break
         default:
             break
@@ -181,8 +178,7 @@ import UserNotificationsUI
             self.smallImageBtn3.isUserInteractionEnabled=false
         }
                 
-        let priceText = "₹ " + (jsonContent.pt_price1)
-        self.priceLabel.text = priceText
+        self.priceLabel.text = jsonContent.pt_price1
         self.buyBtnOutlet.setTitle(jsonContent.pt_product_display_action, for: .normal)
         
         // Set light mode colors

@@ -1,5 +1,10 @@
 Change Log
 ==========
+Version 2.0.1: (4 December, 2026)
+-----------------------------------------------
+- **Bug Fixes:**
+  - Fixed the vertical pt_product_display template so pt_price1, pt_price2, and pt_price3 render exactly as sent, the SDK automatically prepended ₹  to every price. If your app relies on the rupee symbol, include it directly in the price value.**
+
 Version 2.0.0 (23 November, 2026)
 -----------------------------------------------
 - **CocoaPods sunset:** The podspec and README now carry a sunset notice. CocoaPods trunk becomes read-only on December 2, 2026, and CleverTap releases published after that date go to our own specs repo. Add `source 'https://github.com/CleverTap/podspecs.git'` and `source 'https://cdn.cocoapods.org/'` to the top of your Podfile to keep receiving updates. Existing installs are unaffected.
