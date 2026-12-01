@@ -1,9 +1,9 @@
 Change Log
 ==========
-Version TODO(verify): next version and date (Unreleased)
+Version 2.0.1: (4 December, 2026)
 -----------------------------------------------
 - **Bug Fixes:**
-  - Fixed the vertical `pt_product_display` template so `pt_price1`, `pt_price2` and `pt_price3` show exactly as sent. Before, the SDK always added `₹ ` in front of the price, so `$50` showed as `₹ $50`. This matches the Android SDK. **If your app sends a bare number and relied on the rupee symbol, include it in the price itself, for example `₹50`.**
+  - Fixed the vertical pt_product_display template so pt_price1, pt_price2, and pt_price3 render exactly as sent, the SDK automatically prepended ₹  to every price. If your app relies on the rupee symbol, include it directly in the price value.**
 
 Version 2.0.0 (23 November, 2026)
 -----------------------------------------------
