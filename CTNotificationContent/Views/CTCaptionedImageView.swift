@@ -16,7 +16,6 @@ struct CaptionedImageViewComponents {
     var imgCornerRadius: CGFloat = 0
     var imgBorderWidth: CGFloat = 0
     var imgBorderClr: String = ConstantKeys.kDefaultBorderColor
-    var imageHeight: CGFloat = 0
     var rootHeight: CGFloat = 0
 }
 
@@ -24,8 +23,8 @@ class CTCaptionedImageView : UIView {
     var components = CaptionedImageViewComponents()
     var isGifSupported: Bool = false
 
-    private var imageView: SDAnimatedImageView = {
-        let imageView = SDAnimatedImageView()
+    private var imageView: CTStyledImageView = {
+        let imageView = CTStyledImageView()
         imageView.contentMode = .scaleAspectFit
         imageView.layer.borderColor = UIColor.lightGray.cgColor
         imageView.layer.masksToBounds = true
@@ -135,12 +134,10 @@ class CTCaptionedImageView : UIView {
     }
     
     private func applyImageStyling() {
-        CTUtiltiy.applyImageStyling(
-            to: imageView,
+        imageView.applyImageStyling(
             cornerRadius: components.imgCornerRadius,
             borderWidth: components.imgBorderWidth,
             borderClr: components.imgBorderClr,
-            imageHeight: components.imageHeight,
             rootHeight: components.rootHeight
         )
     }

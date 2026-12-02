@@ -108,4 +108,36 @@ final class CTCaptionedImageViewTests: XCTestCase {
         try assertCaptionShown(in: view)
         XCTAssertNil(try imageView(in: view).image)
     }
+
+    func testRoundedCornersFollowASquareImageInsideTheWideBox() throws {
+        let squareImageFile = FileManager.default.temporaryDirectory
+            .appendingPathComponent("square_\(UUID().uuidString).png")
+        let rendererFormat = UIGraphicsImageRendererFormat()
+        rendererFormat.scale = 1
+        let squareImage = UIGraphicsImageRenderer(size: CGSize(width: 800, height: 800), format: rendererFormat).image { context in
+            UIColor.red.setFill()
+            context.fill(CGRect(x: 0, y: 0, width: 800, height: 800))
+        }
+        try XCTUnwrap(squareImage.pngData()).write(to: squareImageFile)
+        temporaryFiles.append(squareImageFile)
+
+        var components = makeComponents(imageUrl: squareImageFile.absoluteString)
+        components.imgCornerRadius = 20
+        components.rootHeight = 300
+        let view = CTCaptionedImageView(components: components, isGifSupported: true)
+        view.frame = CGRect(x: 0, y: 0, width: 390, height: 300)
+        let shownImageView = try imageView(in: view)
+
+        XCTAssertTrue(runLoop(until: { shownImageView.image != nil }, timeout: 5))
+        view.layoutIfNeeded()
+
+        let boxBounds = shownImageView.bounds
+        XCTAssertGreaterThan(boxBounds.width, boxBounds.height)
+        let mask = try XCTUnwrap(shownImageView.layer.mask)
+        XCTAssertEqual(mask.frame.width, boxBounds.height, accuracy: 0.01)
+        XCTAssertEqual(mask.frame.height, boxBounds.height, accuracy: 0.01)
+        XCTAssertEqual(mask.frame.midX, boxBounds.midX, accuracy: 0.01)
+        XCTAssertEqual(mask.cornerRadius, boxBounds.height * 0.2, accuracy: 0.01)
+        XCTAssertEqual(shownImageView.layer.cornerRadius, 0)
+    }
 }
