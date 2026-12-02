@@ -109,7 +109,7 @@ final class CTCaptionedImageViewTests: XCTestCase {
         XCTAssertNil(try imageView(in: view).image)
     }
 
-    func testRoundedCornersFollowASquareImageInsideTheWideBox() throws {
+    func testRoundedCornersCoverTheWholeBoxForASquareImage() throws {
         let squareImageFile = FileManager.default.temporaryDirectory
             .appendingPathComponent("square_\(UUID().uuidString).png")
         let rendererFormat = UIGraphicsImageRendererFormat()
@@ -133,10 +133,9 @@ final class CTCaptionedImageViewTests: XCTestCase {
 
         let boxBounds = shownImageView.bounds
         XCTAssertGreaterThan(boxBounds.width, boxBounds.height)
+        XCTAssertEqual(shownImageView.contentMode, .scaleAspectFill)
         let mask = try XCTUnwrap(shownImageView.layer.mask)
-        XCTAssertEqual(mask.frame.width, boxBounds.height, accuracy: 0.01)
-        XCTAssertEqual(mask.frame.height, boxBounds.height, accuracy: 0.01)
-        XCTAssertEqual(mask.frame.midX, boxBounds.midX, accuracy: 0.01)
+        XCTAssertEqual(mask.frame, boxBounds)
         XCTAssertEqual(mask.cornerRadius, boxBounds.height * 0.2, accuracy: 0.01)
         XCTAssertEqual(shownImageView.layer.cornerRadius, 0)
     }

@@ -22,7 +22,6 @@ struct VerticalImageProperties: Decodable {
     let pt_big_img: String?
     let pt_big_img_alt_text: String?
     let pt_gif: String?
-    let pt_scale_type: String?
 
     // MARK: - Expanded Text Overlays
     let pt_text1: String?

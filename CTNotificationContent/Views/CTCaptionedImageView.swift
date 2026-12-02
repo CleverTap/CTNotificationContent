@@ -25,7 +25,7 @@ class CTCaptionedImageView : UIView {
 
     private var imageView: CTStyledImageView = {
         let imageView = CTStyledImageView()
-        imageView.contentMode = .scaleAspectFit
+        imageView.contentMode = .scaleAspectFill
         imageView.layer.borderColor = UIColor.lightGray.cgColor
         imageView.layer.masksToBounds = true
         imageView.isAccessibilityElement = true

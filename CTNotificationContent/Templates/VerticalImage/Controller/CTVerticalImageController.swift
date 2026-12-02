@@ -224,7 +224,6 @@ import SDWebImage
                     }
                     self.bigImageView.accessibilityLabel = json.pt_big_img_alt_text ?? CTAccessibility.kDefaultImageDescription
                     self.applyBigImageStyling()
-                    self.configureScaleType(json.pt_scale_type)
                     self.setFrameWithImage()
                 }
             }
@@ -332,7 +331,6 @@ import SDWebImage
                 self.bigImageView.image = imageData
                 self.bigImageView.accessibilityLabel = self.bigImageAltText ?? CTAccessibility.kDefaultImageDescription
                 self.applyBigImageStyling()
-                self.configureScaleType(self.jsonContent?.pt_scale_type)
                 self.setFrameWithImage()
             }
         }
@@ -409,15 +407,6 @@ import SDWebImage
         let borderWidth = CGFloat(jsonContent?.pt_img_border_width?.value ?? 0)
         let borderClr = jsonContent?.pt_img_border_clr ?? ConstantKeys.kDefaultBorderColor
         bigImageView.applyImageStyling(cornerRadius: cornerRadius, borderWidth: borderWidth, borderClr: borderClr, rootHeight: rootHeight)
-    }
-
-    func configureScaleType(_ scaleType: String?) {
-        switch scaleType?.uppercased() {
-        case "FIT_CENTER":
-            bigImageView.contentMode = .scaleAspectFit
-        default:
-            bigImageView.contentMode = .scaleAspectFill
-        }
     }
 
     // MARK: - Constraints
