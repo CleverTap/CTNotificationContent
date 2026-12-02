@@ -67,8 +67,8 @@ import SDWebImage
     // MARK: - UI Elements
 
     /// Left column: portrait/vertical image
-    private var bigImageView: CTStyledImageView = {
-        let imageView = CTStyledImageView()
+    private var bigImageView: SDAnimatedImageView = {
+        let imageView = SDAnimatedImageView()
         imageView.contentMode = .scaleAspectFill
         imageView.layer.masksToBounds = true
         imageView.isAccessibilityElement = true
@@ -406,7 +406,7 @@ import SDWebImage
         let cornerRadius = CGFloat(jsonContent?.pt_img_corner_radius?.value ?? 8.0)
         let borderWidth = CGFloat(jsonContent?.pt_img_border_width?.value ?? 0)
         let borderClr = jsonContent?.pt_img_border_clr ?? ConstantKeys.kDefaultBorderColor
-        bigImageView.applyImageStyling(cornerRadius: cornerRadius, borderWidth: borderWidth, borderClr: borderClr, rootHeight: rootHeight)
+        CTUtiltiy.applyImageStyling(to: bigImageView, cornerRadius: cornerRadius, borderWidth: borderWidth, borderClr: borderClr, imageHeight: imageHeight, rootHeight: rootHeight)
     }
 
     // MARK: - Constraints

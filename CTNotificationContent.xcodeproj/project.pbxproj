@@ -38,7 +38,6 @@
 		488F31AB2816FFF300AE3AC8 /* ct_pause_button.png in Resources */ = {isa = PBXBuildFile; fileRef = 488F31A62816FFF300AE3AC8 /* ct_pause_button.png */; };
 		488F31AE2817000200AE3AC8 /* CTVideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 488F31AC2817000200AE3AC8 /* CTVideoPlayerView.swift */; };
 		488F31AF2817000200AE3AC8 /* CTCaptionedImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 488F31AD2817000200AE3AC8 /* CTCaptionedImageView.swift */; };
-		A7C3D2E1F0B9A8C7D6E5F402 /* CTStyledImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C3D2E1F0B9A8C7D6E5F401 /* CTStyledImageView.swift */; };
 		488F31BB2817008300AE3AC8 /* BaseCTNotificationContentViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 488F31BA2817008300AE3AC8 /* BaseCTNotificationContentViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		488F31BD2817009900AE3AC8 /* BaseCTNotificationContentViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 488F31BC2817009900AE3AC8 /* BaseCTNotificationContentViewController.m */; };
 		488F31BF2817011100AE3AC8 /* CTNotificationViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 488F31BE2817011100AE3AC8 /* CTNotificationViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -56,7 +55,6 @@
 		58614E9D2F9A3F7A000D1C8A /* CTFiveIconsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58614E972F9A3F7A000D1C8A /* CTFiveIconsViewController.swift */; };
 		60AA2C337F2BC545E569FF1B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2678384EBED77CF558893143 /* Foundation.framework */; };
 		9885293BB8B48AF3CA89199D /* CTTimerTemplateControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC4EEDCD4EFCE04CCBBB89C3 /* CTTimerTemplateControllerTests.swift */; };
-		B7C3D2E1F0B9A8C7D6E5F404 /* CTStyledImageViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C3D2E1F0B9A8C7D6E5F403 /* CTStyledImageViewTests.swift */; };
 		C7D3E2F1A0B9C8D7E6F5A406 /* CTImageFillTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7D3E2F1A0B9C8D7E6F5A405 /* CTImageFillTests.swift */; };
 		A1B2C3D4E5F60001A1B2C3D4 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60002A1B2C3D4 /* SDWebImage */; };
 		AC10AA0228BCCCBB00E72588 /* CTNotificationContentLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC10AA0128BCCCBB00E72588 /* CTNotificationContentLogger.swift */; };
@@ -105,7 +103,6 @@
 		488F31A62816FFF300AE3AC8 /* ct_pause_button.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ct_pause_button.png; sourceTree = "<group>"; };
 		488F31AC2817000200AE3AC8 /* CTVideoPlayerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CTVideoPlayerView.swift; sourceTree = "<group>"; };
 		488F31AD2817000200AE3AC8 /* CTCaptionedImageView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CTCaptionedImageView.swift; sourceTree = "<group>"; };
-		A7C3D2E1F0B9A8C7D6E5F401 /* CTStyledImageView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CTStyledImageView.swift; sourceTree = "<group>"; };
 		488F31BA2817008300AE3AC8 /* BaseCTNotificationContentViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BaseCTNotificationContentViewController.h; sourceTree = "<group>"; };
 		488F31BC2817009900AE3AC8 /* BaseCTNotificationContentViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BaseCTNotificationContentViewController.m; sourceTree = "<group>"; };
 		488F31BE2817011100AE3AC8 /* CTNotificationViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CTNotificationViewController.h; sourceTree = "<group>"; };
@@ -127,7 +124,6 @@
 		A15A7ADA6AD528046B2A01C1 /* CTCaptionedImageViewTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CTCaptionedImageViewTests.swift; sourceTree = "<group>"; };
 		AC10AA0128BCCCBB00E72588 /* CTNotificationContentLogger.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CTNotificationContentLogger.swift; sourceTree = "<group>"; };
 		EC4EEDCD4EFCE04CCBBB89C3 /* CTTimerTemplateControllerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CTTimerTemplateControllerTests.swift; sourceTree = "<group>"; };
-		B7C3D2E1F0B9A8C7D6E5F403 /* CTStyledImageViewTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CTStyledImageViewTests.swift; sourceTree = "<group>"; };
 		C7D3E2F1A0B9C8D7E6F5A405 /* CTImageFillTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CTImageFillTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -158,7 +154,6 @@
 			isa = PBXGroup;
 			children = (
 				488F31AD2817000200AE3AC8 /* CTCaptionedImageView.swift */,
-				A7C3D2E1F0B9A8C7D6E5F401 /* CTStyledImageView.swift */,
 				488F31AC2817000200AE3AC8 /* CTVideoPlayerView.swift */,
 			);
 			path = Views;
@@ -528,7 +523,6 @@
 				91B3501818AA7564961E3889 /* CTContentLogTests.swift */,
 				A1C0DE5E5D0000000000FR01 /* CTSdkVersionRegistrationTests.swift */,
 				A15A7ADA6AD528046B2A01C1 /* CTCaptionedImageViewTests.swift */,
-				B7C3D2E1F0B9A8C7D6E5F403 /* CTStyledImageViewTests.swift */,
 				C7D3E2F1A0B9C8D7E6F5A405 /* CTImageFillTests.swift */,
 				0ECF421ADD8BB29FAE2C09FD /* CTZeroBezelControllerTests.swift */,
 			);
@@ -663,7 +657,6 @@
 			files = (
 				0B0115BE2CAFFD8C00985815 /* Extensions.swift in Sources */,
 				488F31AF2817000200AE3AC8 /* CTCaptionedImageView.swift in Sources */,
-				A7C3D2E1F0B9A8C7D6E5F402 /* CTStyledImageView.swift in Sources */,
 				32C575EE28F744E600BF0A3F /* CTRatingsViewController.swift in Sources */,
 				32DFD85128BCCCBB00E72588 /* CTUtility.swift in Sources */,
 				AC10AA0228BCCCBB00E72588 /* CTNotificationContentLogger.swift in Sources */,
@@ -699,7 +692,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				9885293BB8B48AF3CA89199D /* CTTimerTemplateControllerTests.swift in Sources */,
-				B7C3D2E1F0B9A8C7D6E5F404 /* CTStyledImageViewTests.swift in Sources */,
 				C7D3E2F1A0B9C8D7E6F5A406 /* CTImageFillTests.swift in Sources */,
 				44821F7B87768A77EB1EC838 /* CTContentLogTests.swift in Sources */,
 				A1C0DE5E5D0000000000BF01 /* CTSdkVersionRegistrationTests.swift in Sources */,

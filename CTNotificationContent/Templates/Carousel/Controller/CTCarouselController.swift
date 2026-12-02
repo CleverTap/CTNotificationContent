@@ -135,7 +135,7 @@ import UserNotificationsUI
                                 return
                             }
                             if imageData != nil {
-                                let itemComponents = CaptionedImageViewComponents(caption: self.templateCaption, subcaption: self.templateSubcaption, imageUrl: basicImageDetails.url, actionUrl: actionUrl, bgColor: self.bgColor, captionColor: self.captionColor, subcaptionColor: self.subcaptionColor, bgColorDark: self.bgColorDark, captionColorDark: self.captionColorDark, subcaptionColorDark: self.subcaptionColorDark, imageDescription: basicImageDetails.description ?? CTAccessibility.kDefaultImageDescription, imgCornerRadius: imgCornerRadius, imgBorderWidth: imgBorderWidth, imgBorderClr: imgBorderClr, rootHeight: self.rootHeight)
+                                let itemComponents = CaptionedImageViewComponents(caption: self.templateCaption, subcaption: self.templateSubcaption, imageUrl: basicImageDetails.url, actionUrl: actionUrl, bgColor: self.bgColor, captionColor: self.captionColor, subcaptionColor: self.subcaptionColor, bgColorDark: self.bgColorDark, captionColorDark: self.captionColorDark, subcaptionColorDark: self.subcaptionColorDark, imageDescription: basicImageDetails.description ?? CTAccessibility.kDefaultImageDescription, imgCornerRadius: imgCornerRadius, imgBorderWidth: imgBorderWidth, imgBorderClr: imgBorderClr, imageHeight: self.imageHeight, rootHeight: self.rootHeight)
                                 let itemView = CTCaptionedImageView(components: itemComponents, isGifSupported: true)
                                 self.itemViews.append(itemView)
                                 CTContentLog.debug("Basic template rendering image, url=\(basicImageDetails.url)")
@@ -155,7 +155,7 @@ import UserNotificationsUI
                             CTContentLog.debug("Controller deallocated before gif arrived")
                             return
                         }
-                        let itemComponents = CaptionedImageViewComponents(caption: self.templateCaption, subcaption: self.templateSubcaption, imageUrl: basicGifDetails.url, actionUrl: actionUrl, bgColor: self.bgColor, captionColor: self.captionColor, subcaptionColor: self.subcaptionColor, bgColorDark: self.bgColorDark, captionColorDark: self.captionColorDark, subcaptionColorDark: self.subcaptionColorDark, imageDescription: basicGifDetails.description ?? CTAccessibility.kDefaultImageDescription, imgCornerRadius: imgCornerRadius, imgBorderWidth: imgBorderWidth, imgBorderClr: imgBorderClr, rootHeight: self.rootHeight)
+                        let itemComponents = CaptionedImageViewComponents(caption: self.templateCaption, subcaption: self.templateSubcaption, imageUrl: basicGifDetails.url, actionUrl: actionUrl, bgColor: self.bgColor, captionColor: self.captionColor, subcaptionColor: self.subcaptionColor, bgColorDark: self.bgColorDark, captionColorDark: self.captionColorDark, subcaptionColorDark: self.subcaptionColorDark, imageDescription: basicGifDetails.description ?? CTAccessibility.kDefaultImageDescription, imgCornerRadius: imgCornerRadius, imgBorderWidth: imgBorderWidth, imgBorderClr: imgBorderClr, imageHeight: self.imageHeight, rootHeight: self.rootHeight)
                         let itemView = CTCaptionedImageView(components: itemComponents, isGifSupported: true)
                         self.itemViews.append(itemView)
                         CTContentLog.debug("Basic template rendering gif, url=\(basicGifDetails.url)")
@@ -196,7 +196,7 @@ import UserNotificationsUI
                             CTContentLog.error("Skipping image \(index + 1), load failed, url=\(CTContentLog.loggableURL(imageDetails.url))")
                             return
                         }
-                        let itemComponents = CaptionedImageViewComponents(caption: self.templateCaption, subcaption: self.templateSubcaption, imageUrl: imageDetails.url, actionUrl: imageDetails.deeplink, bgColor: self.bgColor, captionColor: self.captionColor, subcaptionColor: self.subcaptionColor, bgColorDark: self.bgColorDark, captionColorDark: self.captionColorDark, subcaptionColorDark: self.subcaptionColorDark, imageDescription: imageDetails.description ?? "\(CTAccessibility.kDefaultImageDescription) \(index + 1)", imgCornerRadius: imgCornerRadius, imgBorderWidth: imgBorderWidth, imgBorderClr: imgBorderClr, rootHeight: self.rootHeight)
+                        let itemComponents = CaptionedImageViewComponents(caption: self.templateCaption, subcaption: self.templateSubcaption, imageUrl: imageDetails.url, actionUrl: imageDetails.deeplink, bgColor: self.bgColor, captionColor: self.captionColor, subcaptionColor: self.subcaptionColor, bgColorDark: self.bgColorDark, captionColorDark: self.captionColorDark, subcaptionColorDark: self.subcaptionColorDark, imageDescription: imageDetails.description ?? "\(CTAccessibility.kDefaultImageDescription) \(index + 1)", imgCornerRadius: imgCornerRadius, imgBorderWidth: imgBorderWidth, imgBorderClr: imgBorderClr, imageHeight: self.imageHeight, rootHeight: self.rootHeight)
                         orderedItemViews[index] = CTCaptionedImageView(components: itemComponents, isGifSupported: false)
                     }
                 }

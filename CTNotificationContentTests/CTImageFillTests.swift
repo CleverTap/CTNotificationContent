@@ -1,5 +1,6 @@
 import XCTest
 import UIKit
+import SDWebImage
 @testable import CTNotificationContent
 
 final class CTImageFillTests: XCTestCase {
@@ -68,15 +69,15 @@ final class CTImageFillTests: XCTestCase {
         return try XCTUnwrap(itemView.subviews.compactMap { $0 as? UIImageView }.first).contentMode
     }
 
-    private func styledImageViews(in view: UIView) -> [CTStyledImageView] {
-        var styledViews: [CTStyledImageView] = []
-        if let styledView = view as? CTStyledImageView {
-            styledViews.append(styledView)
+    private func animatedImageViews(in view: UIView) -> [SDAnimatedImageView] {
+        var animatedViews: [SDAnimatedImageView] = []
+        if let animatedView = view as? SDAnimatedImageView {
+            animatedViews.append(animatedView)
         }
         for subview in view.subviews {
-            styledViews.append(contentsOf: styledImageViews(in: subview))
+            animatedViews.append(contentsOf: animatedImageViews(in: subview))
         }
-        return styledViews
+        return animatedViews
     }
 
     private func loadedImageItemViews(of controller: CTCarouselController) -> [CTCaptionedImageView] {
@@ -148,7 +149,7 @@ final class CTImageFillTests: XCTestCase {
         let controller = try makeTimerController(fields: [:])
         controller.loadViewIfNeeded()
 
-        let timerImageView = try XCTUnwrap(styledImageViews(in: controller.view).first)
+        let timerImageView = try XCTUnwrap(animatedImageViews(in: controller.view).first)
         XCTAssertEqual(timerImageView.contentMode, .scaleAspectFill)
     }
 
@@ -156,7 +157,7 @@ final class CTImageFillTests: XCTestCase {
         let controller = try makeTimerController(fields: ["pt_scale_type": "FIT_CENTER"])
         controller.loadViewIfNeeded()
 
-        let timerImageView = try XCTUnwrap(styledImageViews(in: controller.view).first)
+        let timerImageView = try XCTUnwrap(animatedImageViews(in: controller.view).first)
         XCTAssertEqual(timerImageView.contentMode, .scaleAspectFill)
     }
 
@@ -168,7 +169,7 @@ final class CTImageFillTests: XCTestCase {
         controller.data = try jsonString(["pt_title": "Title", "pt_msg": "Message", "pt_big_img": imageUrl, "pt_scale_type": "FIT_CENTER"])
         controller.loadViewIfNeeded()
 
-        let bigImageView = try XCTUnwrap(styledImageViews(in: controller.view).first)
+        let bigImageView = try XCTUnwrap(animatedImageViews(in: controller.view).first)
         XCTAssertTrue(runLoop(until: { bigImageView.image != nil }, timeout: 5))
         runLoop(until: { false }, timeout: 0.2)
         XCTAssertEqual(bigImageView.contentMode, .scaleAspectFill)
