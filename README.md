@@ -315,8 +315,8 @@ pt_title_clr | Optional | Title Color in HEX
 pt_msg_clr | Optional | Message Color in HEX
 pt_title_clr_dark | Optional | Title Color for dark mode in HEX
 pt_msg_clr_dark | Optional | Message Color for dark mode in HEX
-pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string)
-pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string)
+pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string, max 10)
+pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string, max 8)
 pt_img_border_clr | Optional | Image border color in HEX. Applies only when `pt_img_border_width` is set
 pt_json | Optional | Above keys in JSON format
 
@@ -343,8 +343,8 @@ pt_title_clr | Optional | Title Color in HEX
 pt_msg_clr | Optional | Message Color in HEX
 pt_title_clr_dark | Optional | Title Color for dark mode in HEX
 pt_msg_clr_dark | Optional | Message Color for dark mode in HEX
-pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string)
-pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string)
+pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string, max 10)
+pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string, max 8)
 pt_img_border_clr | Optional | Image border color in HEX. Applies only when `pt_img_border_width` is set
 pt_json | Optional | Above keys in JSON format
 
@@ -371,8 +371,8 @@ pt_title_clr | Optional | Title Color in HEX
 pt_msg_clr | Optional | Message Color in HEX
 pt_title_clr_dark | Optional | Title Color for dark mode in HEX
 pt_msg_clr_dark | Optional | Message Color for dark mode in HEX
-pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string)
-pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string)
+pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string, max 10)
+pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string, max 8)
 pt_img_border_clr | Optional | Image border color in HEX. Applies only when `pt_img_border_width` is set
 pt_json | Optional | Above keys in JSON format
 
@@ -413,8 +413,8 @@ pt_title_clr | Optional | Title Color in HEX
 pt_msg_clr | Optional | Message Color in HEX
 pt_title_clr_dark | Optional | Title Color for dark mode in HEX
 pt_msg_clr_dark | Optional | Message Color for dark mode in HEX
-pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string)
-pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string)
+pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string, max 10)
+pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string, max 8)
 pt_img_border_clr | Optional | Image border color in HEX. Applies only when `pt_img_border_width` is set
 pt_json | Optional | Above keys in JSON format
 
@@ -463,8 +463,8 @@ pt_title_clr | Optional | Title Color in HEX
 pt_msg_clr | Optional | Message Color in HEX
 pt_title_clr_dark | Optional | Title Color for dark mode in HEX
 pt_msg_clr_dark | Optional | Message Color for dark mode in HEX
-pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string)
-pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string)
+pt_img_corner_radius | Optional | Image corner radius as a percentage of the image height (numeric or string, max 10)
+pt_img_border_width | Optional | Image border width as a percentage of the notification height, where `10` is 1% (numeric or string, max 8)
 pt_img_border_clr | Optional | Image border color in HEX. Applies only when `pt_img_border_width` is set
 pt_json | Optional | Above keys in JSON format
 

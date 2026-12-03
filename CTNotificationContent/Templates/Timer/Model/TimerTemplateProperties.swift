@@ -48,8 +48,8 @@ struct TimerTemplateProperties: Decodable {
     let pt_chrono_border_radius: FlexibleDouble?
 
     // Image styling
-    let pt_img_corner_radius: FlexibleDouble?
-    let pt_img_border_width: FlexibleDouble?
+    @CTCappedStylingValue<CTCornerRadiusCap> var pt_img_corner_radius: Double?
+    @CTCappedStylingValue<CTBorderWidthCap> var pt_img_border_width: Double?
     let pt_img_border_clr: String?
 
     enum CodingKeys: String, CodingKey {
@@ -98,8 +98,8 @@ struct TimerTemplateProperties: Decodable {
         pt_chrono_border_width = try container.decodeIfPresent(FlexibleDouble.self, forKey: .pt_chrono_border_width)
         pt_chrono_border_radius = try container.decodeIfPresent(FlexibleDouble.self, forKey: .pt_chrono_border_radius)
 
-        pt_img_corner_radius = try container.decodeIfPresent(FlexibleDouble.self, forKey: .pt_img_corner_radius)
-        pt_img_border_width = try container.decodeIfPresent(FlexibleDouble.self, forKey: .pt_img_border_width)
+        _pt_img_corner_radius = try container.decode(CTCappedStylingValue<CTCornerRadiusCap>.self, forKey: .pt_img_corner_radius)
+        _pt_img_border_width = try container.decode(CTCappedStylingValue<CTBorderWidthCap>.self, forKey: .pt_img_border_width)
         pt_img_border_clr = try container.decodeIfPresent(String.self, forKey: .pt_img_border_clr)
 
         // Value for pt_timer_threshold and pt_timer_end key can be Int or String if received from JSON data or individual keys respectively, so checked for both case if present or else nil.

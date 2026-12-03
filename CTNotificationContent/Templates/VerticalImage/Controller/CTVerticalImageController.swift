@@ -67,8 +67,8 @@ import SDWebImage
     // MARK: - UI Elements
 
     /// Left column: portrait/vertical image
-    private var bigImageView: SDAnimatedImageView = {
-        let imageView = SDAnimatedImageView()
+    private var bigImageView: CTStyledImageView = {
+        let imageView = CTStyledImageView()
         imageView.contentMode = .scaleAspectFill
         imageView.layer.masksToBounds = true
         imageView.isAccessibilityElement = true
@@ -404,11 +404,10 @@ import SDWebImage
     }
 
     private func applyBigImageStyling() {
-        // Default to 8.0 when key is absent to preserve the existing Vertical Image look.
-        let cornerRadius = CGFloat(jsonContent?.pt_img_corner_radius?.value ?? 8.0)
-        let borderWidth = CGFloat(jsonContent?.pt_img_border_width?.value ?? 0)
+        let cornerRadius = CGFloat(jsonContent?.pt_img_corner_radius ?? 0)
+        let borderWidth = CGFloat(jsonContent?.pt_img_border_width ?? 0)
         let borderClr = jsonContent?.pt_img_border_clr ?? ConstantKeys.kDefaultBorderColor
-        CTUtiltiy.applyImageStyling(to: bigImageView, cornerRadius: cornerRadius, borderWidth: borderWidth, borderClr: borderClr, imageHeight: imageHeight, rootHeight: rootHeight)
+        bigImageView.applyImageStyling(cornerRadius: cornerRadius, borderWidth: borderWidth, borderClr: borderClr, rootHeight: rootHeight)
     }
 
     func configureScaleType(_ scaleType: String?) {
