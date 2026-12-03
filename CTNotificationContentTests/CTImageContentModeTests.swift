@@ -163,15 +163,27 @@ final class CTImageContentModeTests: XCTestCase {
 
     // MARK: - Vertical image template
 
-    func testVerticalImageIgnoresFitCenter() throws {
+    private func verticalImageContentMode(scaleType: String?) throws -> UIView.ContentMode {
         let imageUrl = try writeImageFile(width: 600, height: 900)
+        var fields: [String: Any] = ["pt_title": "Title", "pt_msg": "Message", "pt_big_img": imageUrl]
+        if let scaleType = scaleType {
+            fields["pt_scale_type"] = scaleType
+        }
         let controller = CTVerticalImageController()
-        controller.data = try jsonString(["pt_title": "Title", "pt_msg": "Message", "pt_big_img": imageUrl, "pt_scale_type": "FIT_CENTER"])
+        controller.data = try jsonString(fields)
         controller.loadViewIfNeeded()
 
         let bigImageView = try XCTUnwrap(animatedImageViews(in: controller.view).first)
         XCTAssertTrue(runLoop(until: { bigImageView.image != nil }, timeout: 5))
         runLoop(until: { false }, timeout: 0.2)
-        XCTAssertEqual(bigImageView.contentMode, .scaleAspectFill)
+        return bigImageView.contentMode
+    }
+
+    func testVerticalImageFillsByDefault() throws {
+        XCTAssertEqual(try verticalImageContentMode(scaleType: nil), .scaleAspectFill)
+    }
+
+    func testVerticalImageFitsWithFitCenter() throws {
+        XCTAssertEqual(try verticalImageContentMode(scaleType: "FIT_CENTER"), .scaleAspectFit)
     }
 }
