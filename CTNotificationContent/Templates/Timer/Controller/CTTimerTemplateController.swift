@@ -37,7 +37,7 @@ import SDWebImage
     var imgBorderClr: String = ConstantKeys.kDefaultBorderColor
     private var imageView: SDAnimatedImageView = {
         let imageView = SDAnimatedImageView()
-        imageView.contentMode = .scaleAspectFill
+        imageView.contentMode = .scaleAspectFit
         imageView.layer.borderColor = UIColor.lightGray.cgColor
         imageView.layer.masksToBounds = true
         imageView.isAccessibilityElement = true

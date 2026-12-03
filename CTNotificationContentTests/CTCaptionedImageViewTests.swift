@@ -136,7 +136,7 @@ final class CTCaptionedImageViewTests: XCTestCase {
         view.layoutIfNeeded()
 
         XCTAssertGreaterThan(shownImageView.bounds.width, shownImageView.bounds.height)
-        XCTAssertEqual(shownImageView.contentMode, .scaleAspectFill)
+        XCTAssertEqual(shownImageView.contentMode, .scaleAspectFit)
         XCTAssertNil(shownImageView.layer.mask)
         XCTAssertTrue(shownImageView.clipsToBounds)
         XCTAssertEqual(shownImageView.layer.cornerRadius, imageBoxHeight * 0.2, accuracy: 0.01)

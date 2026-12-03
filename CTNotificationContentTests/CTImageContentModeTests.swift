@@ -3,7 +3,7 @@ import UIKit
 import SDWebImage
 @testable import CTNotificationContent
 
-final class CTImageFillTests: XCTestCase {
+final class CTImageContentModeTests: XCTestCase {
 
     private var temporaryFiles: [URL] = []
 
@@ -19,7 +19,7 @@ final class CTImageFillTests: XCTestCase {
 
     private func writeImageFile(width: CGFloat, height: CGFloat) throws -> String {
         let imageFile = FileManager.default.temporaryDirectory
-            .appendingPathComponent("image_fill_\(Int(width))x\(Int(height))_\(UUID().uuidString).png")
+            .appendingPathComponent("image_content_mode_\(Int(width))x\(Int(height))_\(UUID().uuidString).png")
         let rendererFormat = UIGraphicsImageRendererFormat()
         rendererFormat.scale = 1
         let image = UIGraphicsImageRenderer(size: CGSize(width: width, height: height), format: rendererFormat).image { context in
@@ -86,36 +86,36 @@ final class CTImageFillTests: XCTestCase {
 
     // MARK: - Captioned image view
 
-    func testCaptionedImageViewFills() throws {
+    func testCaptionedImageViewFits() throws {
         let itemView = CTCaptionedImageView(components: CaptionedImageViewComponents(), isGifSupported: false)
-        XCTAssertEqual(try imageContentMode(of: itemView), .scaleAspectFill)
+        XCTAssertEqual(try imageContentMode(of: itemView), .scaleAspectFit)
     }
 
     // MARK: - Basic template
 
-    func testBasicTemplateFills() throws {
+    func testBasicTemplateFits() throws {
         let imageUrl = try writeImageFile(width: 1200, height: 800)
         let controller = try makeCarouselController(templateType: TemplateConstants.kTemplateBasic,
                                                     fields: ["pt_title": "Title", "pt_big_img": imageUrl])
         controller.loadViewIfNeeded()
 
         XCTAssertTrue(runLoop(until: { !loadedImageItemViews(of: controller).isEmpty }, timeout: 5))
-        XCTAssertEqual(try imageContentMode(of: try XCTUnwrap(loadedImageItemViews(of: controller).first)), .scaleAspectFill)
+        XCTAssertEqual(try imageContentMode(of: try XCTUnwrap(loadedImageItemViews(of: controller).first)), .scaleAspectFit)
     }
 
-    func testBasicTemplateIgnoresFitCenter() throws {
+    func testBasicTemplateIgnoresCenterCrop() throws {
         let imageUrl = try writeImageFile(width: 1000, height: 500)
         let controller = try makeCarouselController(templateType: TemplateConstants.kTemplateBasic,
-                                                    fields: ["pt_title": "Title", "pt_big_img": imageUrl, "pt_scale_type": "FIT_CENTER"])
+                                                    fields: ["pt_title": "Title", "pt_big_img": imageUrl, "pt_scale_type": "CENTER_CROP"])
         controller.loadViewIfNeeded()
 
         XCTAssertTrue(runLoop(until: { !loadedImageItemViews(of: controller).isEmpty }, timeout: 5))
-        XCTAssertEqual(try imageContentMode(of: try XCTUnwrap(loadedImageItemViews(of: controller).first)), .scaleAspectFill)
+        XCTAssertEqual(try imageContentMode(of: try XCTUnwrap(loadedImageItemViews(of: controller).first)), .scaleAspectFit)
     }
 
     // MARK: - Carousels
 
-    func testManualCarouselFillsEverySlide() throws {
+    func testManualCarouselFitsEverySlide() throws {
         let firstImageUrl = try writeImageFile(width: 1200, height: 800)
         let secondImageUrl = try writeImageFile(width: 1000, height: 500)
         let controller = try makeCarouselController(templateType: TemplateConstants.kTemplateManualCarousel,
@@ -124,41 +124,41 @@ final class CTImageFillTests: XCTestCase {
 
         XCTAssertTrue(runLoop(until: { loadedImageItemViews(of: controller).count == 2 }, timeout: 5))
         for itemView in loadedImageItemViews(of: controller) {
-            XCTAssertEqual(try imageContentMode(of: itemView), .scaleAspectFill)
+            XCTAssertEqual(try imageContentMode(of: itemView), .scaleAspectFit)
         }
     }
 
-    func testAutoCarouselIgnoresFitCenter() throws {
+    func testAutoCarouselIgnoresCenterCrop() throws {
         let firstImageUrl = try writeImageFile(width: 1200, height: 800)
         let secondImageUrl = try writeImageFile(width: 1600, height: 900)
         let controller = try makeCarouselController(templateType: TemplateConstants.kTemplateAutoCarousel,
-                                                    fields: ["pt_title": "Title", "pt_img1": firstImageUrl, "pt_img2": secondImageUrl, "pt_scale_type": "FIT_CENTER"])
+                                                    fields: ["pt_title": "Title", "pt_img1": firstImageUrl, "pt_img2": secondImageUrl, "pt_scale_type": "CENTER_CROP"])
         controller.loadViewIfNeeded()
 
         XCTAssertTrue(runLoop(until: { loadedImageItemViews(of: controller).count == 2 }, timeout: 5))
         controller.timer?.invalidate()
         controller.timer = nil
         for itemView in loadedImageItemViews(of: controller) {
-            XCTAssertEqual(try imageContentMode(of: itemView), .scaleAspectFill)
+            XCTAssertEqual(try imageContentMode(of: itemView), .scaleAspectFit)
         }
     }
 
     // MARK: - Timer template
 
-    func testTimerImageFills() throws {
+    func testTimerImageFits() throws {
         let controller = try makeTimerController(fields: [:])
         controller.loadViewIfNeeded()
 
         let timerImageView = try XCTUnwrap(animatedImageViews(in: controller.view).first)
-        XCTAssertEqual(timerImageView.contentMode, .scaleAspectFill)
+        XCTAssertEqual(timerImageView.contentMode, .scaleAspectFit)
     }
 
-    func testTimerImageIgnoresFitCenter() throws {
-        let controller = try makeTimerController(fields: ["pt_scale_type": "FIT_CENTER"])
+    func testTimerImageIgnoresCenterCrop() throws {
+        let controller = try makeTimerController(fields: ["pt_scale_type": "CENTER_CROP"])
         controller.loadViewIfNeeded()
 
         let timerImageView = try XCTUnwrap(animatedImageViews(in: controller.view).first)
-        XCTAssertEqual(timerImageView.contentMode, .scaleAspectFill)
+        XCTAssertEqual(timerImageView.contentMode, .scaleAspectFit)
     }
 
     // MARK: - Vertical image template
