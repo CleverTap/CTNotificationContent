@@ -222,8 +222,8 @@ import SDWebImage
         if let bigImgAlt = jsonContent.pt_big_img_alt_text, !bigImgAlt.isEmpty {
             bigImageAltText = bigImgAlt
         }
-        imgCornerRadius = CGFloat(jsonContent.pt_img_corner_radius ?? 0)
-        imgBorderWidth = CGFloat(jsonContent.pt_img_border_width ?? 0)
+        imgCornerRadius = CGFloat(jsonContent.pt_img_corner_radius?.value ?? 0)
+        imgBorderWidth = CGFloat(jsonContent.pt_img_border_width?.value ?? 0)
         imgBorderClr = jsonContent.pt_img_border_clr ?? ConstantKeys.kDefaultBorderColor
 
         if thresholdSeconds <= 0 {

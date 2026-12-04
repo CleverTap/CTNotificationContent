@@ -46,7 +46,7 @@ struct VerticalImageProperties: Decodable {
     let pt_btn_border_width: FlexibleDouble?
 
     // Image styling
-    @CTCappedStylingValue<CTCornerRadiusCap> var pt_img_corner_radius: Double?
-    @CTCappedStylingValue<CTBorderWidthCap> var pt_img_border_width: Double?
+    let pt_img_corner_radius: FlexibleDouble?
+    let pt_img_border_width: FlexibleDouble?
     let pt_img_border_clr: String?
 }

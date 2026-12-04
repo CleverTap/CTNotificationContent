@@ -104,18 +104,6 @@ final class CTVerticalImageControllerTests: XCTestCase {
         XCTAssertEqual(imageBorder.borderColor, UIColor(hex: "#4233d0ff")?.cgColor)
     }
 
-    func testCornersAndBorderAboveTheCapsRenderAtTheCaps() throws {
-        let bigImageView = try loadedBigImageView(styleFields: [
-            "pt_img_corner_radius": "25",
-            "pt_img_border_width": "20"
-        ])
-
-        let rootHeight = 10 + viewWidth * 0.38 * 4 / 3 + 10
-        let mask = try XCTUnwrap(bigImageView.layer.mask)
-        XCTAssertEqual(mask.cornerRadius, bigImageView.bounds.height * 10 / 100, accuracy: 0.01)
-        XCTAssertEqual(try XCTUnwrap(border(of: bigImageView)).borderWidth, rootHeight * 8 / 1000, accuracy: 0.01)
-    }
-
     func testCornersAndBorderFollowAWideImageWithFitCenter() throws {
         let bigImageView = try loadedBigImageView(imageWidth: 900, imageHeight: 600, styleFields: [
             "pt_scale_type": "FIT_CENTER",

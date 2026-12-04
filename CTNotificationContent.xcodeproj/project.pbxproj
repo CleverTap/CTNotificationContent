@@ -57,7 +57,6 @@
 		9885293BB8B48AF3CA89199D /* CTTimerTemplateControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC4EEDCD4EFCE04CCBBB89C3 /* CTTimerTemplateControllerTests.swift */; };
 		C7D3E2F1A0B9C8D7E6F5A406 /* CTImageContentModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7D3E2F1A0B9C8D7E6F5A405 /* CTImageContentModeTests.swift */; };
 		D8E4F3A2B1C0D9E8F7A6B508 /* CTVerticalImageControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E4F3A2B1C0D9E8F7A6B507 /* CTVerticalImageControllerTests.swift */; };
-		F0A6B5C4D3E2F1A0B9C8D704 /* CTCappedStylingValueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A6B5C4D3E2F1A0B9C8D703 /* CTCappedStylingValueTests.swift */; };
 		A1B2C3D4E5F60001A1B2C3D4 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60002A1B2C3D4 /* SDWebImage */; };
 		AC10AA0228BCCCBB00E72588 /* CTNotificationContentLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC10AA0128BCCCBB00E72588 /* CTNotificationContentLogger.swift */; };
 		CFA92785CDB31C59C75A2778 /* CTNotificationContent.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 525715E91E67B8C0000E455B /* CTNotificationContent.framework */; };
@@ -128,7 +127,6 @@
 		EC4EEDCD4EFCE04CCBBB89C3 /* CTTimerTemplateControllerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CTTimerTemplateControllerTests.swift; sourceTree = "<group>"; };
 		C7D3E2F1A0B9C8D7E6F5A405 /* CTImageContentModeTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CTImageContentModeTests.swift; sourceTree = "<group>"; };
 		D8E4F3A2B1C0D9E8F7A6B507 /* CTVerticalImageControllerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CTVerticalImageControllerTests.swift; sourceTree = "<group>"; };
-		F0A6B5C4D3E2F1A0B9C8D703 /* CTCappedStylingValueTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CTCappedStylingValueTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -529,7 +527,6 @@
 				A15A7ADA6AD528046B2A01C1 /* CTCaptionedImageViewTests.swift */,
 				C7D3E2F1A0B9C8D7E6F5A405 /* CTImageContentModeTests.swift */,
 				D8E4F3A2B1C0D9E8F7A6B507 /* CTVerticalImageControllerTests.swift */,
-				F0A6B5C4D3E2F1A0B9C8D703 /* CTCappedStylingValueTests.swift */,
 				0ECF421ADD8BB29FAE2C09FD /* CTZeroBezelControllerTests.swift */,
 			);
 			name = CTNotificationContentTests;
@@ -700,7 +697,6 @@
 				9885293BB8B48AF3CA89199D /* CTTimerTemplateControllerTests.swift in Sources */,
 				C7D3E2F1A0B9C8D7E6F5A406 /* CTImageContentModeTests.swift in Sources */,
 				D8E4F3A2B1C0D9E8F7A6B508 /* CTVerticalImageControllerTests.swift in Sources */,
-				F0A6B5C4D3E2F1A0B9C8D704 /* CTCappedStylingValueTests.swift in Sources */,
 				44821F7B87768A77EB1EC838 /* CTContentLogTests.swift in Sources */,
 				A1C0DE5E5D0000000000BF01 /* CTSdkVersionRegistrationTests.swift in Sources */,
 				53F5AF1B7CF969B9D413C13E /* CTCaptionedImageViewTests.swift in Sources */,

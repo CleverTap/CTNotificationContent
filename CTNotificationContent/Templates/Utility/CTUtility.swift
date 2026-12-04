@@ -19,38 +19,6 @@ struct FlexibleDouble: Decodable {
     }
 }
 
-protocol CTStylingCap {
-    static var maximum: CGFloat { get }
-}
-
-enum CTCornerRadiusCap: CTStylingCap {
-    static let maximum = Constraints.kImageMaxCornerRadius
-}
-
-enum CTBorderWidthCap: CTStylingCap {
-    static let maximum = Constraints.kImageMaxBorderWidth
-}
-
-@propertyWrapper
-struct CTCappedStylingValue<Cap: CTStylingCap>: Decodable {
-    var wrappedValue: Double?
-
-    init(wrappedValue: Double?) {
-        self.wrappedValue = wrappedValue
-    }
-
-    init(from decoder: Decoder) throws {
-        let value = try FlexibleDouble(from: decoder).value
-        wrappedValue = value.isFinite ? min(max(value, 0), Double(Cap.maximum)) : 0
-    }
-}
-
-extension KeyedDecodingContainer {
-    func decode<Cap>(_ type: CTCappedStylingValue<Cap>.Type, forKey key: Key) throws -> CTCappedStylingValue<Cap> {
-        return try decodeIfPresent(type, forKey: key) ?? CTCappedStylingValue(wrappedValue: nil)
-    }
-}
-
 @objc public class CTUtiltiy: NSObject {
 
     private static let imageRequestTimeout: TimeInterval = 10

@@ -404,8 +404,8 @@ import SDWebImage
     }
 
     private func applyBigImageStyling() {
-        let cornerRadius = CGFloat(jsonContent?.pt_img_corner_radius ?? 0)
-        let borderWidth = CGFloat(jsonContent?.pt_img_border_width ?? 0)
+        let cornerRadius = CGFloat(jsonContent?.pt_img_corner_radius?.value ?? 0)
+        let borderWidth = CGFloat(jsonContent?.pt_img_border_width?.value ?? 0)
         let borderClr = jsonContent?.pt_img_border_clr ?? ConstantKeys.kDefaultBorderColor
         bigImageView.applyImageStyling(cornerRadius: cornerRadius, borderWidth: borderWidth, borderClr: borderClr, rootHeight: rootHeight)
     }

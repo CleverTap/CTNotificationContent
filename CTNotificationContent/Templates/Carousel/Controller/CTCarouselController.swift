@@ -103,8 +103,8 @@ import UserNotificationsUI
         deeplinkURL = actionUrl
         updateContentViewBackground()
 
-        let imgCornerRadius = CGFloat(jsonContent.pt_img_corner_radius ?? 0)
-        let imgBorderWidth = CGFloat(jsonContent.pt_img_border_width ?? 0)
+        let imgCornerRadius = CGFloat(jsonContent.pt_img_corner_radius?.value ?? 0)
+        let imgBorderWidth = CGFloat(jsonContent.pt_img_border_width?.value ?? 0)
         let imgBorderClr = jsonContent.pt_img_border_clr ?? ConstantKeys.kDefaultBorderColor
 
         if templateType == TemplateConstants.kTemplateBasic {
