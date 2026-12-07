@@ -1,9 +1,10 @@
 Change Log
 ==========
-Version 2.0.1: (4 December, 2026)
+Version 2.0.1 (4 December, 2026)
 -----------------------------------------------
 - **Bug Fixes:**
-  - Fixed the vertical pt_product_display template so pt_price1, pt_price2, and pt_price3 render exactly as sent, the SDK automatically prepended ₹  to every price. If your app relies on the rupee symbol, include it directly in the price value.**
+  - Fixed the vertical `pt_product_display` template so `pt_price1`, `pt_price2` and `pt_price3` show exactly as sent, without adding `₹` in front. Apps that relied on the symbol should include it in the price, for example `₹50`.
+  - Fixed the image corner radius and border in the Basic, Auto Carousel, Manual Carousel, Timer and Vertical Image templates so they are drawn on the image itself instead of the empty box around it, and Vertical Image no longer rounds its corners when `pt_img_corner_radius` is not set.
 
 Version 2.0.0 (23 November, 2026)
 -----------------------------------------------
