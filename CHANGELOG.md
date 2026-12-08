@@ -1,5 +1,11 @@
 Change Log
 ==========
+Version 2.0.1 (4 December, 2026)
+-----------------------------------------------
+- **Bug Fixes:**
+  - Fixed the vertical `pt_product_display` template so `pt_price1`, `pt_price2` and `pt_price3` show exactly as sent, without adding `₹` in front. Apps that relied on the symbol should include it in the price, for example `₹50`.
+  - Fixed the image corner radius and border in the Basic, Auto Carousel, Manual Carousel, Timer and Vertical Image templates so they are drawn on the image itself instead of the empty box around it, and Vertical Image no longer rounds its corners when `pt_img_corner_radius` is not set.
+
 Version 2.0.0 (23 November, 2026)
 -----------------------------------------------
 - **CocoaPods sunset:** The podspec and README now carry a sunset notice. CocoaPods trunk becomes read-only on December 2, 2026, and CleverTap releases published after that date go to our own specs repo. Add `source 'https://github.com/CleverTap/podspecs.git'` and `source 'https://cdn.cocoapods.org/'` to the top of your Podfile to keep receiving updates. Existing installs are unaffected.
