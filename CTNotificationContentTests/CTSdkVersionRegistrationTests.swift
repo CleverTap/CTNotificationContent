@@ -30,7 +30,7 @@ final class CTSdkVersionRegistrationTests: XCTestCase {
 
         CTNotificationViewController.perform(NSSelectorFromString("registerSdkVersionWithCleverTapCore"))
 
-        XCTAssertEqual(FakeCleverTapCore.versions["CTNotificationContent"], 20000)
+        XCTAssertEqual(FakeCleverTapCore.versions["CTNotificationContent"], 20001)
         // An instance here would mean sharedInstance was called, which locks in
         // the Info.plist account before setCredentialsWithAccountID:.
         XCTAssertEqual(FakeCleverTapCore.instancesCreated, 0)
