@@ -349,6 +349,7 @@ extern "C" {
 @import CoreFoundation;
 @import Foundation;
 @import ObjectiveC;
+@import SDWebImage;
 @import UIKit;
 @import UserNotificationsUI;
 @import WebKit;
@@ -563,6 +564,18 @@ SWIFT_CLASS("_TtC21CTNotificationContent23CTSingleMediaController")
 - (void)playPauseButtonTapped:(UIButton * _Nonnull)sender;
 - (NSString * _Null_unspecified)getDeeplinkUrl SWIFT_WARN_UNUSED_RESULT;
 - (nonnull instancetype)initWithNibName:(NSString * _Nullable)nibNameOrNil bundle:(NSBundle * _Nullable)nibBundleOrNil OBJC_DESIGNATED_INITIALIZER;
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class UIImage;
+SWIFT_CLASS("_TtC21CTNotificationContent17CTStyledImageView")
+@interface CTStyledImageView : SDAnimatedImageView
+@property (nonatomic, strong) UIImage * _Nullable image;
+@property (nonatomic) UIViewContentMode contentMode;
+- (void)layoutSubviews;
+- (nonnull instancetype)initWithImage:(UIImage * _Nullable)image OBJC_DESIGNATED_INITIALIZER;
+- (nonnull instancetype)initWithImage:(UIImage * _Nullable)image highlightedImage:(UIImage * _Nullable)highlightedImage OBJC_DESIGNATED_INITIALIZER SWIFT_AVAILABILITY(ios,introduced=3.0);
+- (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
 @end
 

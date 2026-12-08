@@ -18,7 +18,7 @@
 		</data>
 		<key>Headers/CTNotificationContent-Swift.h</key>
 		<data>
-		JgjGZ2PhAJfcqKje+BFYFTYOPcE=
+		VMVt/WO1hFvynJp5+ex+DlE+WaI=
 		</data>
 		<key>Headers/CTNotificationContent.h</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		82mHSU0byeVY7psoax+Q9sRv1PA=
+		Iv6CbajjjX/jOn9/iizpyolRQNk=
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		LAKiYRTPLDaq4sTdSD5WJ24iCoE=
+		E8kNmlYVZnNQAQCr73a3YXtR38w=
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4BqBe6Uv35I7zdOk89NDrKxlStg=
+		iEXZpBP5bNKcpkgdiztV4lzGd7s=
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		LAKiYRTPLDaq4sTdSD5WJ24iCoE=
+		E8kNmlYVZnNQAQCr73a3YXtR38w=
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		cQiVthWg2pk6AWf6kNX+ahJl0q4=
+		Jo8v1MaUDLjFSD8qS3KwqOH+iFY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -132,7 +132,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pbrhJ/AZ9WFNW5A1eit7HCxrt7kl6QCLBqEynlF4dSs=
+			bUIcXViRIz5HO2LrOUg0tdvFTqq7Fk8EORUl+VhFmhM=
 			</data>
 		</dict>
 		<key>Headers/CTNotificationContent.h</key>
@@ -153,7 +153,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ElBkGuXDwfIp6cuQqaqpN9Dw6lA1LdRbhlWM3GodXy4=
+			qC4tGkIkqQEZNexMDiieTxgei3lfIxpxFrqjUMznp2k=
 			</data>
 		</dict>
 		<key>Modules/CTNotificationContent.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -181,14 +181,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			orzwoIMJcCilX57MIs+Dgi5XediVKMdbAYA0jPnCOqc=
+			9HuwzkuudKiwBgJwninZXaTX005f7/CGSWw12eZcqPs=
 			</data>
 		</dict>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ElBkGuXDwfIp6cuQqaqpN9Dw6lA1LdRbhlWM3GodXy4=
+			qC4tGkIkqQEZNexMDiieTxgei3lfIxpxFrqjUMznp2k=
 			</data>
 		</dict>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -216,7 +216,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S8MPsOLiLKAUkq/yzHmui5IDHnIaGdK3sXZG3u6s+0s=
+			XyWf+ccFychG7L1e+ds/RYiA4Cx06Khn6Y6bgIaD5cY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
