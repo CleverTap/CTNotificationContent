@@ -1,4 +1,5 @@
 import UIKit
+import AVFoundation
 import SDWebImage
 
 struct CaptionedImageViewComponents {
@@ -16,16 +17,62 @@ struct CaptionedImageViewComponents {
     var imgCornerRadius: CGFloat = 0
     var imgBorderWidth: CGFloat = 0
     var imgBorderClr: String = ConstantKeys.kDefaultBorderColor
-    var imageHeight: CGFloat = 0
     var rootHeight: CGFloat = 0
+}
+
+class CTStyledImageView: SDAnimatedImageView {
+    private var cornerRadiusPercent: CGFloat = 0
+    private let visibleImageMask = CALayer()
+    private let visibleImageBorder = CALayer()
+
+    override var image: UIImage? {
+        didSet { setNeedsLayout() }
+    }
+
+    override var contentMode: UIView.ContentMode {
+        didSet { setNeedsLayout() }
+    }
+
+    func applyImageStyling(cornerRadius: CGFloat, borderWidth: CGFloat, borderClr: String, rootHeight: CGFloat) {
+        cornerRadiusPercent = cornerRadius
+        visibleImageBorder.borderWidth = CTUtiltiy.resolveBorderWidth(borderWidth, rootHeight: rootHeight)
+        visibleImageBorder.borderColor = UIColor(hex: borderClr)?.cgColor ?? layer.borderColor
+        setNeedsLayout()
+    }
+
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        guard cornerRadiusPercent > 0 || visibleImageBorder.borderWidth > 0 else {
+            return
+        }
+        var visibleRect = bounds
+        if contentMode == .scaleAspectFit, let imageSize = image?.size, imageSize.width > 0, imageSize.height > 0 {
+            visibleRect = AVMakeRect(aspectRatio: imageSize, insideRect: bounds)
+        }
+        let cornerRadius = min(CTUtiltiy.resolveCornerRadius(cornerRadiusPercent, rootHeight: visibleRect.height),
+                               min(visibleRect.width, visibleRect.height) / 2)
+
+        CATransaction.begin()
+        CATransaction.setDisableActions(true)
+        visibleImageMask.backgroundColor = UIColor.black.cgColor
+        visibleImageMask.frame = visibleRect
+        visibleImageMask.cornerRadius = cornerRadius
+        layer.mask = visibleImageMask
+        visibleImageBorder.frame = visibleRect
+        visibleImageBorder.cornerRadius = cornerRadius
+        if visibleImageBorder.superlayer == nil {
+            layer.addSublayer(visibleImageBorder)
+        }
+        CATransaction.commit()
+    }
 }
 
 class CTCaptionedImageView : UIView {
     var components = CaptionedImageViewComponents()
     var isGifSupported: Bool = false
 
-    private var imageView: SDAnimatedImageView = {
-        let imageView = SDAnimatedImageView()
+    private var imageView: CTStyledImageView = {
+        let imageView = CTStyledImageView()
         imageView.contentMode = .scaleAspectFit
         imageView.layer.borderColor = UIColor.lightGray.cgColor
         imageView.layer.masksToBounds = true
@@ -135,12 +182,10 @@ class CTCaptionedImageView : UIView {
     }
     
     private func applyImageStyling() {
-        CTUtiltiy.applyImageStyling(
-            to: imageView,
+        imageView.applyImageStyling(
             cornerRadius: components.imgCornerRadius,
             borderWidth: components.imgBorderWidth,
             borderClr: components.imgBorderClr,
-            imageHeight: components.imageHeight,
             rootHeight: components.rootHeight
         )
     }
