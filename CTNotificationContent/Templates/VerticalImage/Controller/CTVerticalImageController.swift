@@ -67,8 +67,8 @@ import SDWebImage
     // MARK: - UI Elements
 
     /// Left column: portrait/vertical image
-    private var bigImageView: CTStyledImageView = {
-        let imageView = CTStyledImageView()
+    private var bigImageView: SDAnimatedImageView & CTImageStyling = {
+        let imageView = makeStyledImageView()
         imageView.contentMode = .scaleAspectFill
         imageView.layer.masksToBounds = true
         imageView.isAccessibilityElement = true

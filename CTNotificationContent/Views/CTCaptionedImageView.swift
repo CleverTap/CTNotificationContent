@@ -20,7 +20,15 @@ struct CaptionedImageViewComponents {
     var rootHeight: CGFloat = 0
 }
 
-class CTStyledImageView: SDAnimatedImageView {
+protocol CTImageStyling: AnyObject {
+    func applyImageStyling(cornerRadius: CGFloat, borderWidth: CGFloat, borderClr: String, rootHeight: CGFloat)
+}
+
+func makeStyledImageView() -> SDAnimatedImageView & CTImageStyling {
+    return CTStyledImageView()
+}
+
+fileprivate final class CTStyledImageView: SDAnimatedImageView, CTImageStyling {
     private var cornerRadiusPercent: CGFloat = 0
     private let visibleImageMask = CALayer()
     private let visibleImageBorder = CALayer()
@@ -36,7 +44,7 @@ class CTStyledImageView: SDAnimatedImageView {
     func applyImageStyling(cornerRadius: CGFloat, borderWidth: CGFloat, borderClr: String, rootHeight: CGFloat) {
         cornerRadiusPercent = cornerRadius
         visibleImageBorder.borderWidth = CTUtiltiy.resolveBorderWidth(borderWidth, rootHeight: rootHeight)
-        visibleImageBorder.borderColor = UIColor(hex: borderClr)?.cgColor ?? layer.borderColor
+        visibleImageBorder.borderColor = UIColor(hex: borderClr)?.cgColor ?? UIColor.lightGray.cgColor
         setNeedsLayout()
     }
 
@@ -71,10 +79,9 @@ class CTCaptionedImageView : UIView {
     var components = CaptionedImageViewComponents()
     var isGifSupported: Bool = false
 
-    private var imageView: CTStyledImageView = {
-        let imageView = CTStyledImageView()
+    private var imageView: SDAnimatedImageView & CTImageStyling = {
+        let imageView = makeStyledImageView()
         imageView.contentMode = .scaleAspectFit
-        imageView.layer.borderColor = UIColor.lightGray.cgColor
         imageView.layer.masksToBounds = true
         imageView.isAccessibilityElement = true
         imageView.translatesAutoresizingMaskIntoConstraints = false

@@ -35,10 +35,9 @@ import SDWebImage
     var imgCornerRadius: CGFloat = 0
     var imgBorderWidth: CGFloat = 0
     var imgBorderClr: String = ConstantKeys.kDefaultBorderColor
-    private var imageView: CTStyledImageView = {
-        let imageView = CTStyledImageView()
+    private var imageView: SDAnimatedImageView & CTImageStyling = {
+        let imageView = makeStyledImageView()
         imageView.contentMode = .scaleAspectFit
-        imageView.layer.borderColor = UIColor.lightGray.cgColor
         imageView.layer.masksToBounds = true
         imageView.isAccessibilityElement = true
         imageView.translatesAutoresizingMaskIntoConstraints = false
