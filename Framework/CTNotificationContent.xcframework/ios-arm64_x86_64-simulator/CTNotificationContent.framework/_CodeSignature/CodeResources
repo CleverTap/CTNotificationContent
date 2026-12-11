@@ -30,11 +30,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		82mHSU0byeVY7psoax+Q9sRv1PA=
+		Iv6CbajjjX/jOn9/iizpyolRQNk=
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		LAKiYRTPLDaq4sTdSD5WJ24iCoE=
+		eSogmR+Wf3aJ7hqc2YV0rIh3a+M=
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4BqBe6Uv35I7zdOk89NDrKxlStg=
+		qcEze0uZ5C05E2MDX8FQupq49AU=
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		LAKiYRTPLDaq4sTdSD5WJ24iCoE=
+		eSogmR+Wf3aJ7hqc2YV0rIh3a+M=
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		cQiVthWg2pk6AWf6kNX+ahJl0q4=
+		kCsDXGTRNCmzbnkUefUI87ZU6Pg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -153,7 +153,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ElBkGuXDwfIp6cuQqaqpN9Dw6lA1LdRbhlWM3GodXy4=
+			eaH3YQIm9zF4Z5ymBsy5hhmnlV8I7wid2mnR3TyuWho=
 			</data>
 		</dict>
 		<key>Modules/CTNotificationContent.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -181,14 +181,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			orzwoIMJcCilX57MIs+Dgi5XediVKMdbAYA0jPnCOqc=
+			hQUf0ogsTeYDTogEhdM93dP4mYYQsfOoooKxghYu22Y=
 			</data>
 		</dict>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ElBkGuXDwfIp6cuQqaqpN9Dw6lA1LdRbhlWM3GodXy4=
+			eaH3YQIm9zF4Z5ymBsy5hhmnlV8I7wid2mnR3TyuWho=
 			</data>
 		</dict>
 		<key>Modules/CTNotificationContent.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -216,7 +216,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S8MPsOLiLKAUkq/yzHmui5IDHnIaGdK3sXZG3u6s+0s=
+			kZh9pshfuqH7PjCfla5zej1Ry/GXSKddrV0bOjTETrI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

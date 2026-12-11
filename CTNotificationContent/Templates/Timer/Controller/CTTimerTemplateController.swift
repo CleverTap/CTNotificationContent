@@ -35,10 +35,9 @@ import SDWebImage
     var imgCornerRadius: CGFloat = 0
     var imgBorderWidth: CGFloat = 0
     var imgBorderClr: String = ConstantKeys.kDefaultBorderColor
-    private var imageView: SDAnimatedImageView = {
-        let imageView = SDAnimatedImageView()
+    private var imageView: SDAnimatedImageView & CTImageStyling = {
+        let imageView = makeStyledImageView()
         imageView.contentMode = .scaleAspectFit
-        imageView.layer.borderColor = UIColor.lightGray.cgColor
         imageView.layer.masksToBounds = true
         imageView.isAccessibilityElement = true
         imageView.translatesAutoresizingMaskIntoConstraints = false
@@ -252,7 +251,7 @@ import SDWebImage
                         return
                     }
                     self.imageView.accessibilityLabel = jsonContent.pt_big_img_alt_text ?? CTAccessibility.kDefaultImageDescription
-                    CTUtiltiy.applyImageStyling(to: self.imageView, cornerRadius: self.imgCornerRadius, borderWidth: self.imgBorderWidth, borderClr: self.imgBorderClr, imageHeight: self.imageHeight, rootHeight: self.rootHeight)
+                    self.imageView.applyImageStyling(cornerRadius: self.imgCornerRadius, borderWidth: self.imgBorderWidth, borderClr: self.imgBorderClr, rootHeight: self.rootHeight)
                     self.activateImageViewContraints()
                     self.createFrameWithImage()
                 })
@@ -458,7 +457,7 @@ import SDWebImage
                 CTContentLog.debug("Image rendered, url=\(self.bigImage)")
                 self.imageView.image = imageData
                 self.imageView.accessibilityLabel = self.bigImageAltText ?? CTAccessibility.kDefaultImageDescription
-                CTUtiltiy.applyImageStyling(to: self.imageView, cornerRadius: self.imgCornerRadius, borderWidth: self.imgBorderWidth, borderClr: self.imgBorderClr, imageHeight: self.imageHeight, rootHeight: self.rootHeight)
+                self.imageView.applyImageStyling(cornerRadius: self.imgCornerRadius, borderWidth: self.imgBorderWidth, borderClr: self.imgBorderClr, rootHeight: self.rootHeight)
                 self.activateImageViewContraints()
                 self.createFrameWithImage()
             }
@@ -478,7 +477,7 @@ import SDWebImage
             }
             CTContentLog.debug("Expired gif rendered")
             self.imageView.accessibilityLabel = self.bigImageAltAltText ?? CTAccessibility.kDefaultImageDescription
-            CTUtiltiy.applyImageStyling(to: self.imageView, cornerRadius: self.imgCornerRadius, borderWidth: self.imgBorderWidth, borderClr: self.imgBorderClr, imageHeight: self.imageHeight, rootHeight: self.rootHeight)
+            self.imageView.applyImageStyling(cornerRadius: self.imgCornerRadius, borderWidth: self.imgBorderWidth, borderClr: self.imgBorderClr, rootHeight: self.rootHeight)
             self.createFrameWithImage()
             self.activateImageViewContraints()
         })
@@ -503,7 +502,7 @@ import SDWebImage
                 CTContentLog.debug("Expired image rendered, url=\(self.bigImageAlt)")
                 self.imageView.image = imageData
                 self.imageView.accessibilityLabel = self.bigImageAltAltText ?? CTAccessibility.kDefaultImageDescription
-                CTUtiltiy.applyImageStyling(to: self.imageView, cornerRadius: self.imgCornerRadius, borderWidth: self.imgBorderWidth, borderClr: self.imgBorderClr, imageHeight: self.imageHeight, rootHeight: self.rootHeight)
+                self.imageView.applyImageStyling(cornerRadius: self.imgCornerRadius, borderWidth: self.imgBorderWidth, borderClr: self.imgBorderClr, rootHeight: self.rootHeight)
                 self.createFrameWithImage()
                 self.activateImageViewContraints()
             }

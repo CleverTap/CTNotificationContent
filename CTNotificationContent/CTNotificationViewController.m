@@ -80,8 +80,8 @@ static NSString * const kTemplateRating = @"pt_rating";
 static NSString * const kTemplateVerticalImage = @"pt_vertical_img";
 static NSString * const kTemplateFiveIcons = @"pt_icons";
 static NSString * const kCTNotificationContentSdkName = @"CTNotificationContent";
-// Version 2.0.0 as major * 10000 + minor * 100 + patch, the format CleverTap Core SDK expects.
-static int const kCTNotificationContentVersion = 20000;
+// The version as major * 10000 + minor * 100 + patch, the format CleverTap Core SDK expects.
+static int const kCTNotificationContentVersion = 20001;
 
 @interface CTNotificationViewController () <UNNotificationContentExtension>
 
