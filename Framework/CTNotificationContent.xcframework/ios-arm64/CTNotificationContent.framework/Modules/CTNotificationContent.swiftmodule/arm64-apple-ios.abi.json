@@ -30,6 +30,13 @@
       },
       {
         "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "CTNotificationContent"
+      },
+      {
+        "kind": "Import",
         "name": "SDWebImage",
         "printedName": "SDWebImage",
         "declKind": "Import",
@@ -11938,175 +11945,175 @@
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 96,
+      "offset": 116,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 128,
+      "offset": 148,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 158,
+      "offset": 178,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 189,
+      "offset": 209,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 218,
+      "offset": 238,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 252,
+      "offset": 272,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 289,
+      "offset": 309,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 322,
+      "offset": 342,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 360,
+      "offset": 380,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 401,
+      "offset": 421,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "StringLiteral",
-      "offset": 439,
+      "offset": 459,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "IntegerLiteral",
-      "offset": 477,
+      "offset": 497,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "IntegerLiteral",
-      "offset": 513,
+      "offset": 533,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "IntegerLiteral",
-      "offset": 610,
+      "offset": 629,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "IntegerLiteral",
-      "offset": 642,
+      "offset": 1017,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "BooleanLiteral",
-      "offset": 768,
+      "offset": 2948,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1024,
+      "offset": 3157,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1072,
+      "offset": 3205,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1139,
+      "offset": 3272,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1349,
+      "offset": 3482,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "FloatLiteral",
-      "offset": 1413,
+      "offset": 3546,
       "length": 4,
       "value": "16.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1484,
+      "offset": 3617,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1709,
+      "offset": 3842,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "FloatLiteral",
-      "offset": 1772,
+      "offset": 3905,
       "length": 4,
       "value": "12.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Views\/CTCaptionedImageView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1846,
+      "offset": 3979,
       "length": 5,
       "value": "false"
     },
@@ -12617,154 +12624,154 @@
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3163,
+      "offset": 3180,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3211,
+      "offset": 3228,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3278,
+      "offset": 3295,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "FloatLiteral",
-      "offset": 3439,
+      "offset": 3456,
       "length": 4,
       "value": "18.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3475,
+      "offset": 3492,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3535,
+      "offset": 3552,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "FloatLiteral",
-      "offset": 3690,
+      "offset": 3707,
       "length": 4,
       "value": "14.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3726,
+      "offset": 3743,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3786,
+      "offset": 3803,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "FloatLiteral",
-      "offset": 3939,
+      "offset": 3956,
       "length": 4,
       "value": "14.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3975,
+      "offset": 3992,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4002,
+      "offset": 4019,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4065,
+      "offset": 4082,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "FloatLiteral",
-      "offset": 4218,
+      "offset": 4235,
       "length": 4,
       "value": "14.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "IntegerLiteral",
-      "offset": 4254,
+      "offset": 4271,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4281,
+      "offset": 4298,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4344,
+      "offset": 4361,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "FloatLiteral",
-      "offset": 4582,
+      "offset": 4599,
       "length": 4,
       "value": "16.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "FloatLiteral",
-      "offset": 4643,
+      "offset": 4660,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4684,
+      "offset": 4701,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4788,
+      "offset": 4805,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/VerticalImage\/Controller\/CTVerticalImageController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4820,
+      "offset": 4837,
       "length": 4,
       "value": "true"
     },
@@ -13583,63 +13590,63 @@
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/Timer\/Controller\/CTTimerTemplateController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1687,
+      "offset": 1640,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/Timer\/Controller\/CTTimerTemplateController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1735,
+      "offset": 1688,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/Timer\/Controller\/CTTimerTemplateController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1802,
+      "offset": 1755,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/Timer\/Controller\/CTTimerTemplateController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2012,
+      "offset": 1965,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/Timer\/Controller\/CTTimerTemplateController.swift",
       "kind": "FloatLiteral",
-      "offset": 2076,
+      "offset": 2029,
       "length": 4,
       "value": "16.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/Timer\/Controller\/CTTimerTemplateController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2194,
+      "offset": 2147,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/Timer\/Controller\/CTTimerTemplateController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2419,
+      "offset": 2372,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/Timer\/Controller\/CTTimerTemplateController.swift",
       "kind": "FloatLiteral",
-      "offset": 2482,
+      "offset": 2435,
       "length": 4,
       "value": "12.0"
     },
     {
       "filePath": "\/Users\/reshab\/Documents\/CTNotificationContent\/CTNotificationContent\/Templates\/Timer\/Controller\/CTTimerTemplateController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2610,
+      "offset": 2563,
       "length": 5,
       "value": "false"
     },
