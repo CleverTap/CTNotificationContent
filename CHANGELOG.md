@@ -1,6 +1,6 @@
 Change Log
 ==========
-Version 2.0.1 (10 December, 2026)
+Version 2.0.1 (11 December, 2026)
 -----------------------------------------------
 - **Bug Fixes:**
   - Fixed the vertical Product Display template so prices show exactly as sent, without adding `₹` in front. If your app relied on the symbol, include it in the price, for example `₹50`.
